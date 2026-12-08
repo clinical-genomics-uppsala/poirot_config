@@ -1,7 +1,7 @@
 ---
   reference:
     genepanels:
-      checksum: b899101ab9d29f470e1c07fd903696da
+      checksum: e4d186c93917bf4fbf38879fffa663a4
       path: poirot/config/gene_panels/genepanels_WGS.list
       type: file
       url: file:poirot_config/config/gene_panels/genepanels_WGS.list
@@ -15,11 +15,11 @@
       checksum: 56148127c908f5c7d12b50790680288e
       type: file
       url: file:poirot_config/config/gene_panels/Angioodem_v1.list
-    Arftlig_hematologi:
-      path: poirot/config/gene_panels/Arftlig_hematologi.list
+    Arftlig_hematologi_v4:
+      path: poirot/config/gene_panels/Arftlig_hematologi_v4.list
       checksum: c52fc121369b7a847d09bc09e87d6d6c
       type: file
-      url: file:poirot_config/config/gene_panels/Arftlig_hematologi.list
+      url: file:poirot_config/config/gene_panels/Arftlig_hematologi_v4.list
     Arytmi_och_kardiomyopati_v3:
       path: poirot/config/gene_panels/Arytmi_och_kardiomyopati_v3.list
       checksum: 29be7b7c6a090efdef7fbe70faa3d78e
