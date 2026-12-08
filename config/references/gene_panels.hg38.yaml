@@ -1,7 +1,7 @@
 ---
   reference:
     genepanels:
-      checksum: ef950ee9a9ee324c0a0dbb8de662c94a
+      checksum: b899101ab9d29f470e1c07fd903696da
       path: poirot/config/gene_panels/genepanels_WGS.list
       type: file
       url: file:poirot_config/config/gene_panels/genepanels_WGS.list
@@ -15,6 +15,11 @@
       checksum: 56148127c908f5c7d12b50790680288e
       type: file
       url: file:poirot_config/config/gene_panels/Angioodem_v1.list
+    Arftlig_hematologi:
+      path: poirot/config/gene_panels/Arftlig_hematologi.list
+      checksum: c52fc121369b7a847d09bc09e87d6d6c
+      type: file
+      url: file:poirot_config/config/gene_panels/Arftlig_hematologi.list
     Arytmi_och_kardiomyopati_v3:
       path: poirot/config/gene_panels/Arytmi_och_kardiomyopati_v3.list
       checksum: 29be7b7c6a090efdef7fbe70faa3d78e
@@ -360,11 +365,16 @@
       checksum: 396f4d3df4a8f35e1f4f753a4bf79e7c
       type: file
       url: file:poirot_config/config/gene_panels/Spermiedefekter_v1.list
-    Trombocytopenier:
-      path: poirot/config/gene_panels/Trombocytopenier.list
-      checksum: 9f574a0896d2190f4382749091f5fe75
+    Telomersjukdom_v1:
+      path: poirot/config/gene_panels/Telomersjukdom_v1.list
+      checksum: 5c7aa6542a01c1c6a9ab5eb3f2052308
       type: file
-      url: file:poirot_config/config/gene_panels/Trombocytopenier.list
+      url: file:poirot_config/config/gene_panels/Telomersjukdom_v1.list
+    Trombocytopeni_v3:
+      path: poirot/config/gene_panels/Trombocytopeni_v3.list
+      checksum: d652742b69470d870b47f4ae6703aff4
+      type: file
+      url: file:poirot_config/config/gene_panels/Trombocytopeni_v3.list
     Tubulopati_v1:
       path: poirot/config/gene_panels/Tubulopati_v1.list
       checksum: 60420a38b046fde220b3832ee4d82cb8
