@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.23.1](https://github.com/clinical-genomics-uppsala/poirot_config/compare/v0.23.0...v0.23.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* Update release-please.yaml ([8593d41](https://github.com/clinical-genomics-uppsala/poirot_config/commit/8593d4132ac99a9d1ad4c60c3442028e3b7d8854))
+
 ## [0.23.0](https://github.com/clinical-genomics-uppsala/poirot_config/compare/v0.22.0...v0.23.0) (2026-11-27)
 
 
